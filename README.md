@@ -2,7 +2,7 @@
 
 **Find the fairest place in Singapore for a group of friends to meet.**
 
-Live at **[www.lepaksg.com](https://www.lepaksg.com)**
+Live at **[www.lepaksg.com](https://www.lepaksg.com)** · TikTok **[@lepak.sg](https://www.tiktok.com/@lepak.sg)**
 
 <p align="center">
   <img src="assets/search-car.gif" width="560" alt="The search spreading across Singapore's roads from four friends at once, then the meeting spot appearing">
