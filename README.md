@@ -22,8 +22,8 @@ Everyone adds where they're starting from. Lepak searches the road network (or t
 - **Car or Bus & MRT.** Bus & MRT covers buses, MRT and LRT, with a leaving time: now, peak hour, daytime or evening.
 - **Where to meet:** malls, MRT/LRT stations, hawker centres, food courts or cafés.
 - **Two rules:**
-  - **Fairest** makes the longest trip as short as possible.
-  - **Least travel** makes everyone's total as short as possible.
+  - **Fair for everyone** makes the longest trip as short as possible.
+  - **Least total time** makes everyone's trips added together as short as possible.
 - **The result:**
   - each friend's route and travel time
   - other spots nearby
@@ -140,16 +140,55 @@ Friends testing on their iPhones found things no test caught:
   - the search engine against a Python reference
   - the data pipeline (pytest)
   - the API
-- **Releases:** every change goes to a dev site first. Production only gets it after testing on a real iPhone.
+- **Releases:** every change goes to a test site first and is checked there before it goes live.
 
-## Timeline
+## Updates
 
-| Date | |
-|---|---|
-| 28 Nov 2026 | Idea, plan and design |
-| 29 Nov | First version live: real road data, the search engine, the web app, accounts |
-| 5–6 Dec | Map rebuilt for smooth zoom; Bus & MRT with LTA data, time of day, LRT |
-| 6–7 Dec | Phone app layout, route clean-up, the lepaksg.com domain, fixes from real users |
+Newest first. Friends' feedback shaped a lot of these.
+
+### Update 3: easier for first-timers
+
+**3.1 · 31 Dec 2026**
+- MRT stations are now the default place to meet
+- Search understands block numbers, unit numbers and short names
+- After you add someone, you're back on the main page and can see they went in
+- The phone's Back button closes what's open instead of leaving the site
+- Undo after removing someone, and a Clear button on the plan
+- Works better on slow or dropped internet
+
+**3.0 · 31 Dec 2026**
+- Opens on an empty plan, with an example search playing on the map behind it
+- Trips are written out as steps: which bus or train, and from where
+- Car or Bus & MRT is asked up front
+- Plainer words and bigger buttons
+- Come back later and your group's answer is already there
+
+### Update 2: Bus & MRT and a new map
+
+**2.4 · 16 Dec 2026**
+- Smoother phone cards: the plan slides away during a search and comes back after
+- One tap to start searching for a friend's place
+
+**2.3 · 16 Dec 2026**
+- Lighter, smoother map animation
+- Repeat visits load about 7 KB instead of about 560 KB
+
+**2.2 · 7 Dec 2026**
+- Moved to lepaksg.com
+- Fixes from friends testing on their iPhones
+
+**2.1 · 6–7 Dec 2026**
+- A layout made for phones, with cards you can drag
+- Bus routes that follow the road properly
+
+**2.0 · 5–6 Dec 2026**
+- Bus & MRT, with buses, MRT, LRT and time of day
+- Map rebuilt for smooth zooming
+
+### Update 1: first version
+
+**1.0 · 28–29 Nov 2026**
+- From idea to live site in two days: real Singapore roads, the fair-spot search, accounts, saved groups and invite links
 
 <p align="center">
   <img src="assets/desktop-bus-mrt.png" width="820" alt="Desktop: four friends meeting at Bishan MRT by Bus and MRT">
